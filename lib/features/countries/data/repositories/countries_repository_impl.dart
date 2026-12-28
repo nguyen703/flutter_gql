@@ -28,7 +28,7 @@ class CountriesRepositoryImpl implements CountriesRepository {
   @override
   Future<Country?> getCountry({required String code}) async {
     final result = await _client.query(
-      QueryOptions(document: gql(getCountryQuery)),
+      QueryOptions(document: gql(getCountryQuery), variables: {'code': code}),
     );
 
     if (result.hasException) {

@@ -10,8 +10,10 @@ dependencies:
   equatable: ^3.0.0
   flutter:
     sdk: flutter
+  flutter_redux: ^0.10.0
   get_it: ^9.3.0
   graphql: ^5.2.4
+  redux: ^5.0.0
 
 dev_dependencies:
   flutter_test:
